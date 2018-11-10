@@ -1,6 +1,7 @@
 # Requirements
 1. Golang >= 1.10 (For running the server).
 1. Python (2 or 3 is okay).
+1. Git bash (Windows).
 
 # Installation
 1. Go to project root directory
