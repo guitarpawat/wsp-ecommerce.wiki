@@ -1,3 +1,7 @@
+# Requirements
+1. Golang >= 1.10 (For running the server).
+1. Python (2 or 3 is okay).
+
 # Installation
 1. Go to project root directory
 1. Run `pip install -r requirements.txt` (with admin privilege on Windows).
@@ -6,4 +10,5 @@
 
 # Run tests
 1. Go to project root directory
+1. Start the server.
 1. Run `./robot/chrome.sh`
